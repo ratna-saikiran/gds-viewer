@@ -31,3 +31,7 @@ On GitHub, turn on Pages for the main branch, root folder.
 - It is a logic simulation. Delays are counted in cells, not nanoseconds, and there is no analogue behaviour.
 - A transistor whose poly and diffusion are drawn in different cells is not found.
 - OASIS files are not supported. Export them as GDSII first.
+
+## License
+
+The code is under the [MIT License](LICENSE). The example layout `aes_core.gds` contains standard cells from the SkyWater Sky130 PDK, which keep their own license.
